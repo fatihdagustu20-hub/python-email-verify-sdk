@@ -21,4 +21,4 @@ dependencies = ["requests>=2.25.0"]
 [project.urls]
 Homepage = "https://fatihai.app"
 Documentation = "https://fatihai.app/docs"
-Repository = "https://github.com/fatihdagustu20-hub/email-verify-sdk"
+Repository = "https://github.com/fatihdagustu20-hub/python-email-verify-sdk"
